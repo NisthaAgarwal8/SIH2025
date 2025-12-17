@@ -1,0 +1,51 @@
+/* src/pages/DashboardPage.css */
+.dashboard-page {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.dashboard-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  overflow: hidden;
+  background: var(--bg-primary);
+  position: relative;
+}
+
+.coming-soon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 2rem;
+}
+
+.coming-soon i {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  color: var(--accent-primary);
+  opacity: 0.7;
+}
+
+.coming-soon h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.coming-soon p {
+  font-size: 1.125rem;
+  max-width: 400px;
+  line-height: 1.6;
+}

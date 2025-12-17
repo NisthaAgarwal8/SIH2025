@@ -1,0 +1,145 @@
+/* src/components/Police/EFIRGenerator.css */
+.efir-generator-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 1rem;
+}
+
+.efir-generator-modal {
+  background: var(--bg-secondary);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  max-width: 600px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-xl);
+  animation: modalSlideIn 0.3s ease-out;
+}
+
+.efir-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.efir-header h3 {
+  color: var(--accent-danger);
+  margin: 0 0 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.efir-header p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.efir-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.efir-item {
+  background: var(--bg-tertiary);
+  padding: 1rem;
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--accent-danger);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.efir-info h4 {
+  margin: 0 0 0.25rem;
+  color: var(--text-primary);
+  font-size: 1.1rem;
+}
+
+.efir-id {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin: 0 0 0.5rem;
+  font-family: 'Courier New', monospace;
+}
+
+.efir-reason {
+  color: var(--accent-danger);
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+}
+
+.efir-time {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.efir-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 120px;
+}
+
+.efir-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-base);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.efir-button.generate {
+  background: var(--accent-danger);
+  color: white;
+}
+
+.efir-button.generate:hover {
+  background: var(--accent-danger-dark);
+}
+
+.efir-button.dismiss {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.efir-button.dismiss:hover {
+  background: var(--bg-tertiary);
+}
+
+@media (max-width: 768px) {
+  .efir-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .efir-actions {
+    flex-direction: row;
+    width: 100%;
+  }
+  
+  .efir-button {
+    flex: 1;
+  }
+}

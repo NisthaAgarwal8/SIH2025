@@ -1,0 +1,306 @@
+/* src/components/Police/EFIRManagement.css */
+.efir-management {
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.efir-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.efir-header h2 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.efir-header h2 i {
+  color: #3b82f6;
+}
+
+.filter-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.filter-controls select {
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: white;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.btn-refresh {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.btn-refresh:hover {
+  background-color: #2563eb;
+}
+
+.efir-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.no-efirs {
+  text-align: center;
+  padding: 3rem;
+  color: #6b7280;
+}
+
+.no-efirs i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #d1d5db;
+}
+
+.no-efirs p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.efir-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #3b82f6;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.efir-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.efir-card.status-generated {
+  border-left-color: #3b82f6;
+}
+
+.efir-card.status-in_progress {
+  border-left-color: #f59e0b;
+}
+
+.efir-card.status-resolved {
+  border-left-color: #10b981;
+}
+
+.efir-card.status-closed {
+  border-left-color: #6b7280;
+}
+
+.efir-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.efir-header h4 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.generated {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.status-badge.in_progress {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.resolved {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.closed {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.efir-details {
+  margin-bottom: 1rem;
+}
+
+.efir-details p {
+  margin: 0.5rem 0;
+  color: #4b5563;
+  line-height: 1.4;
+}
+
+.efir-details strong {
+  color: #374151;
+  min-width: 100px;
+  display: inline-block;
+}
+
+.efir-actions {
+  background-color: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.efir-actions textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  resize: vertical;
+  min-height: 60px;
+}
+
+.efir-actions textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.btn-primary,
+.btn-success {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 0.85rem;
+}
+
+.btn-primary {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb;
+}
+
+.btn-success {
+  background-color: #10b981;
+  color: white;
+}
+
+.btn-success:hover:not(:disabled) {
+  background-color: #059669;
+}
+
+.btn-success:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .efir-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  
+  .filter-controls {
+    justify-content: space-between;
+  }
+  
+  .efir-card {
+    padding: 1rem;
+  }
+  
+  .efir-details p {
+    font-size: 0.9rem;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+  
+  .btn-primary,
+  .btn-success {
+    width: 100%;
+  }
+}
+
+/* Animation for refresh button */
+.btn-refresh:active i {
+  animation: spin 0.5s linear;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Loading state for cards */
+.efir-card.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.efir-card.loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.efir-card.loading::before {
+  content: '⏳';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  z-index: 10;
+}

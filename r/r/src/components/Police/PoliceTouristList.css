@@ -1,0 +1,72 @@
+/* src/components/Police/PoliceTouristList.css */
+.inactivity-alert {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.inactivity-alert.warning {
+  background: rgba(245, 158, 11, 0.2);
+  color: var(--accent-warning);
+}
+
+.inactivity-alert.critical {
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--accent-danger);
+}
+
+.police-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.action-btn {
+  padding: 0.4rem 0.75rem;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-base);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.action-btn.small {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.7rem;
+}
+
+.action-btn.primary {
+  background: var(--accent-primary);
+  color: white;
+}
+
+.action-btn.primary:hover {
+  background: var(--accent-primary-dark);
+}
+
+.action-btn.secondary {
+  background: var(--accent-secondary);
+  color: white;
+}
+
+.action-btn.secondary:hover {
+  background: var(--accent-secondary-dark);
+}
+
+.action-btn.danger {
+  background: var(--accent-danger);
+  color: white;
+}
+
+.action-btn.danger:hover {
+  background: var(--accent-danger-dark);
+}
